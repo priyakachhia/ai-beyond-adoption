@@ -7,8 +7,7 @@
 A large country can account for a high share of all Claude activity while ranking lower on usage relative to population. In October 2026, the United States accounted for 17.34% of usage and had an index of 3.25×. Singapore accounted for 0.64% and had an index of 5.85×. The index makes it possible to compare intensity across countries of different sizes.
 
 ## Preparing the data
-
-Run the following validation using Python and pandas from the repository root directory. Claude.ai data.
+The analysis uses [claude_global_usage_2024_2026.csv](Data/claude_global_usage_2024_2026.csv), a country-by-month dataset prepared from the [Anthropic Economic Index](https://huggingface.co/datasets/Anthropic/EconomicIndex).
 
 - Retain country records and match each month to the global automation rate from the global record. Exclude global records from country counts.
 - Convert percentage fields to decimal shares and keep the usage index as a multiple.
@@ -24,7 +23,7 @@ Run the following validation using Python and pandas from the repository root di
 | Gap in percentage points | Multiply the country automation share minus the global share by 100. Namibia’s gap is (0.5823 − 0.5084) × 100 = +7.39. |
 | Spearman’s ρ | Rank each October series in ascending order with average ranks for ties. Calculate the Pearson correlation of the paired ranks, giving each geography equal weight. |
 
-Run this check with pandas from the directory containing the workbook’s CSV.
+Run the following validation using Python and pandas from the repository root directory.
 
 ```python
 import pandas as pd
