@@ -27,6 +27,22 @@ The usage index compares each country’s share of Claude usage with its share o
 3. Switch **Select Metric** from automation to augmentation to explore monthly changes from April 2024 through October 2026.
 4. Scroll to the benchmark chart to compare the five highest and five lowest automation rates against the same global baseline.
 
+## Tools and Technologies
+
+- **Tableau** — Interactive dashboards, calculated fields, parameters, filters and dashboard actions.
+- **Python (Pandas)** — Data preparation, transformation and statistical validation.
+- **Statistical Analysis** — Spearman rank correlation and global benchmarking.
+- **Geospatial Analysis** — Country-level usage intensity and population-adjusted comparisons.
+
+## Repository Structure
+
+| Resource | Description |
+|----------|-------------|
+| [Dataset](Data/claude_global_usage_2024_2026.csv) | Processed country-level monthly dataset |
+| [Tableau Workbook](Tableau/AI_Beyond_Adoption.twbx) | Packaged interactive Tableau workbook |
+| [Dashboard Preview](Images/AI_Beyond_Adoption.png) | Full dashboard visualization |
+| [Analysis](ANALYSIS.md) | Analytical methodology, calculations and validation |
+
 ## Data and interpretation
 
 The [Anthropic Economic Index](https://huggingface.co/datasets/Anthropic/EconomicIndex) provides the Claude.ai data. Automation covers tasks delegated to Claude. Augmentation covers collaborative interactions such as refining ideas and checking work.
@@ -34,5 +50,14 @@ The [Anthropic Economic Index](https://huggingface.co/datasets/Anthropic/Economi
 These results describe Claude.ai interactions. They cannot establish how widely people in a country use AI or whether higher usage causes a change in automation.
 
 [Read the analysis and calculation notes](ANALYSIS.md)
+
+## Data Attribution
+
+- **Source:** [Anthropic Economic Index](https://huggingface.co/datasets/Anthropic/EconomicIndex)
+- **License:** CC BY
+- **Coverage:** April 2024 – October 2026
+- **Dataset:** 3,553 country-month observations across 127 countries and territories.
+
+The original dataset was processed, transformed and enriched with calculated metrics for this analysis.
 
 **Priya Mihir Kachhia** · Tableau Public · Python and pandas for data preparation
