@@ -2,6 +2,8 @@
 
 [Explore the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/priya.mihir.kachhia/viz/AI_Beyond_Adoption/AIBeyondAdoption)
 
+[![AI Beyond Adoption Dashboard](Images/AI_Beyond_Adoption.png)](https://public.tableau.com/app/profile/priya.mihir.kachhia/viz/AI_Beyond_Adoption/AIBeyondAdoption)
+
 **Do people use Claude more for automation in places where Claude usage is more intensive?** In October 2026, the pattern ran in the opposite direction. Across 118 countries and territories, higher usage intensity tended to coincide with a lower share of automated interactions (Spearman’s ρ = −0.52).
 
 ## What the dashboard shows
