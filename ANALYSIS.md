@@ -29,7 +29,7 @@ Run this check with pandas from the directory containing the workbook’s CSV.
 ```python
 import pandas as pd
 
-data = pd.read_csv("AI_Atlas.csv")
+data = pd.read_csv("Data/claude_global_usage_2024_2026.csv")
 assert not data.duplicated(["ISO3", "Month"]).any()
 october = data.loc[data["Month"] == "2026-10-01"]
 pair = october[["Usage Index", "Automation"]].dropna()
