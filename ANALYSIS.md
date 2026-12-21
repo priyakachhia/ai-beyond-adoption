@@ -8,7 +8,7 @@ A large country can account for a high share of all Claude activity while rankin
 
 ## Preparing the data
 
-The Tableau workbook uses AI_Atlas.csv, a country-by-month table prepared from [Anthropic Economic Index](https://huggingface.co/datasets/Anthropic/EconomicIndex) Claude.ai data.
+Run the following validation using Python and pandas from the repository root directory. Claude.ai data.
 
 - Retain country records and match each month to the global automation rate from the global record. Exclude global records from country counts.
 - Convert percentage fields to decimal shares and keep the usage index as a multiple.
